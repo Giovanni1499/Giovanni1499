@@ -6,4 +6,4 @@
 - 💻 I worked as a **Software Developer** at KPM Analytics from April 2024 to November 2026
 - 📫 Contact(s):
   * giovanni.ambrosi14@gmail.com
-  * [Linkedin](www.linkedin.com/in/giovanni-ambrosi-b3848125b)
+  * [Linkedin](https://www.linkedin.com/in/giovanni-ambrosi-b3848125b/)
